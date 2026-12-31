@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SaaS HTTP Security Headers &amp; RFC 9116 security.txt Checklist (2026) | TrustReady</title>
+  <meta name="description" content="Fix failing HSTS, CSP, X-Frame-Options, Referrer-Policy, and /.well-known/security.txt checks before a customer reviews your website." />
+  <link rel="canonical" href="https://darpanmurly.github.io/security-questionnaire-guides/saas-http-security-headers-security-txt-checklist/" />
+  <meta property="og:title" content="SaaS HTTP Security Headers &amp; RFC 9116 security.txt Checklist (2026)" />
+  <meta property="og:description" content="Fix failing HSTS, CSP, X-Frame-Options, Referrer-Policy, and /.well-known/security.txt checks before a customer reviews your website." />
+  <meta property="og:url" content="https://darpanmurly.github.io/security-questionnaire-guides/saas-http-security-headers-security-txt-checklist/" />
+  <meta property="og:image" content="https://darpanmurly.github.io/security-questionnaire-guides/og-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Which HTTP security headers should I check first?","acceptedAnswer":{"@type":"Answer","text":"Strict-Transport-Security (HSTS), Content-Security-Policy (CSP), X-Frame-Options, X-Content-Type-Options (nosniff), Referrer-Policy, and /.well-known/security.txt."}},{"@type":"Question","name":"How long does it take to harden a Node/Express or Next.js SaaS app?","acceptedAnswer":{"@type":"Answer","text":"Most headers and the security.txt file are quick to add. Allow more time for CSP: start in report-only mode, fix what it reports, then enforce it."}}]}</script>
+  <style>
+    body{margin:0;background:#080c14;color:#e2e8f0;font-family:system-ui,-apple-system,sans-serif;line-height:1.68}
+    .wrap{max-width:820px;margin:0 auto;padding:36px 20px 72px}
+    .nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b;padding-bottom:16px;margin-bottom:32px}
+    .brand{color:#fbbf24;font-weight:800;text-decoration:none;font-size:18px}
+    .btn{background:#d97706;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+    .eyebrow{color:#fbbf24;font-size:12px;font-weight:700;letter-spacing:.08em}
+    h1{font-size:34px;line-height:1.2;margin:10px 0 16px;color:#fff}
+    h2{font-size:21px;margin:28px 0 10px;color:#f8fafc}
+    .card{background:#111827;border:1px solid #1e293b;border-radius:14px;padding:20px;margin:18px 0}
+    .cta{background:linear-gradient(135deg,#b45309,#d97706);border-radius:16px;padding:24px;margin-top:34px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="../">TrustReady</a>
+      <a class="btn" href="https://trustready.onrender.com/?utm_source=seo_guide">Grade Your SaaS Domain Free →</a>
+    </nav>
+    <div class="eyebrow">OWASP SECURE HEADERS · RFC 9116</div>
+    <h1>SaaS HTTP Security Headers &amp; security.txt Checklist</h1>
+    <p style="font-size:17px;color:#cbd5e1">Some buyers use security rating tools, such as BitSight, SecurityScorecard or UpGuard, to check your public website. These are the standard headers to review first.</p>
+    <div class="card"><h2>1. Strict-Transport-Security (HSTS) &amp; TLS 1.3</h2><p style="margin:0;color:#cbd5e1">Forces browsers to connect strictly over HTTPS and prevents SSL-stripping downgrade attacks. Set max-age=31536000; includeSubDomains.</p></div><div class="card"><h2>2. Content-Security-Policy (CSP) &amp; X-Frame-Options</h2><p style="margin:0;color:#cbd5e1">Blocks unauthorized script injection (XSS) and prevents malicious sites from embedding your authenticated app inside a hidden clickjacking iframe.</p></div><div class="card"><h2>3. X-Content-Type-Options, Referrer-Policy &amp; security.txt</h2><p style="margin:0;color:#cbd5e1">Pair nosniff + strict-origin-when-cross-origin with a valid /.well-known/security.txt containing your security@ email and expiration timestamp.</p></div>
+    <h2>Frequently Asked Questions</h2>
+    <div class="card"><h3 style="margin:0 0 8px;color:#fff;font-size:16px">Which HTTP security headers should I check first?</h3><p style="margin:0;color:#cbd5e1">Strict-Transport-Security (HSTS), Content-Security-Policy (CSP), X-Frame-Options, X-Content-Type-Options (nosniff), Referrer-Policy, and /.well-known/security.txt.</p></div><div class="card"><h3 style="margin:0 0 8px;color:#fff;font-size:16px">How long does it take to harden a Node/Express or Next.js SaaS app?</h3><p style="margin:0;color:#cbd5e1">Most headers and the security.txt file are quick to add. Allow more time for CSP: start in report-only mode, fix what it reports, then enforce it.</p></div>
+    <div class="card">
+      <h2 style="margin-top:0">Answering a questionnaire now?</h2>
+      <p style="margin:0 0 16px;color:#cbd5e1">The Security Questionnaire Kit is an Excel answer bank with 60 common questions. Each has wording for controls that are in place, in progress or not yet started. It also includes 6 policy templates. From $39 on Gumroad.</p>
+      <a class="btn" href="https://darpanmurly.gumroad.com/l/security-questionnaire-kit">See the Security Questionnaire Kit</a>
+      <p style="margin:16px 0 0;color:#cbd5e1">Want to try it first? <a style="color:#fbbf24" href="https://darpanmurly.gumroad.com/l/security-questionnaire-starter">Get the free 10-question workbook</a>.</p>
+    </div>
+    <h2>More guides</h2>
+    <ul><li><a style="color:#fbbf24" href="../answer-enterprise-security-questionnaire-without-soc2-yet/">How to Answer an Enterprise Security Questionnaire (SIG/CAIQ) Before SOC 2 Type II</a></li><li><a style="color:#fbbf24" href="../security-questionnaire-answer-examples/">Security Questionnaire Answer Examples: Yes, In Progress and Not Yet</a></li><li><a style="color:#fbbf24" href="../no-penetration-test-report-security-questionnaire/">No Penetration Test Report? How to Answer the Security Questionnaire</a></li><li><a style="color:#fbbf24" href="../business-continuity-plan-security-questionnaire-answer/">Do You Have a Business Continuity Plan? Example Answers for Small SaaS</a></li></ul>
+    <div class="cta">
+      <h2 style="margin:0 0 8px;color:#fff">Check your own website and draft your answers</h2>
+      <p style="margin:0 0 16px;color:#fef3c7">Live HTTP security headers + security.txt scanner, free 10-question SIG/CAIQ autofiller, and $49 flat 5-Asset Enterprise Trust Pack.</p>
+      <a class="btn" style="background:#0f172a" href="https://trustready.onrender.com/?utm_source=seo_guide">Launch Free TrustReady Grader →</a>
+    </div>
+  </div>
+</body>
+</html>

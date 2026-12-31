@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>How to Answer an Enterprise Security Questionnaire (SIG/CAIQ) Before SOC 2 Type II | TrustReady</title>
+  <meta name="description" content="How to answer an enterprise security questionnaire honestly before you have SOC 2: your trust page, SIG Lite answers, sub-processors and security headers." />
+  <link rel="canonical" href="https://darpanmurly.github.io/security-questionnaire-guides/answer-enterprise-security-questionnaire-without-soc2-yet/" />
+  <meta property="og:title" content="How to Answer an Enterprise Security Questionnaire (SIG/CAIQ) Before SOC 2 Type II" />
+  <meta property="og:description" content="How to answer an enterprise security questionnaire honestly before you have SOC 2: your trust page, SIG Lite answers, sub-processors and security headers." />
+  <meta property="og:url" content="https://darpanmurly.github.io/security-questionnaire-guides/answer-enterprise-security-questionnaire-without-soc2-yet/" />
+  <meta property="og:image" content="https://darpanmurly.github.io/security-questionnaire-guides/og-card.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Can a startup win enterprise deals without a SOC 2 Type II report?","acceptedAnswer":{"@type":"Answer","text":"Sometimes. It depends on the buyer and the data involved. Some will review your answers, policies and SOC 2 plan instead, and others require a report. Ask early whether it is a firm requirement."}},{"@type":"Question","name":"What is /.well-known/security.txt (RFC 9116)?","acceptedAnswer":{"@type":"Answer","text":"It is a standard plain-text file hosted on your domain telling security researchers and enterprise procurement teams how to report vulnerabilities responsibly."}}]}</script>
+  <style>
+    body{margin:0;background:#080c14;color:#e2e8f0;font-family:system-ui,-apple-system,sans-serif;line-height:1.68}
+    .wrap{max-width:820px;margin:0 auto;padding:36px 20px 72px}
+    .nav{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #1e293b;padding-bottom:16px;margin-bottom:32px}
+    .brand{color:#fbbf24;font-weight:800;text-decoration:none;font-size:18px}
+    .btn{background:#d97706;color:#fff;padding:10px 18px;border-radius:10px;text-decoration:none;font-weight:700;font-size:14px}
+    .eyebrow{color:#fbbf24;font-size:12px;font-weight:700;letter-spacing:.08em}
+    h1{font-size:34px;line-height:1.2;margin:10px 0 16px;color:#fff}
+    h2{font-size:21px;margin:28px 0 10px;color:#f8fafc}
+    .card{background:#111827;border:1px solid #1e293b;border-radius:14px;padding:20px;margin:18px 0}
+    .cta{background:linear-gradient(135deg,#b45309,#d97706);border-radius:16px;padding:24px;margin-top:34px}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <nav class="nav">
+      <a class="brand" href="../">TrustReady</a>
+      <a class="btn" href="https://trustready.onrender.com/?utm_source=seo_guide">Grade Your SaaS Domain Free →</a>
+    </nav>
+    <div class="eyebrow">B2B SAAS DEAL VELOCITY · SIG LITE &amp; CAIQ</div>
+    <h1>How to Answer Enterprise Security Questionnaires Before Getting SOC 2</h1>
+    <p style="font-size:17px;color:#cbd5e1">Your contact at a large customer says yes, then procurement sends a long security questionnaire asking for SOC 2 Type II. Here is how a small team can answer it honestly without a report.</p>
+    <div class="card"><h2>1. Never Fake SOC 2 — Leverage Your Cloud Provider’s Inheritance + Written Controls</h2><p style="margin:0;color:#cbd5e1">Say that you do not hold a SOC 2 report. Then name your hosting provider, check which reports it publishes, and explain that those cover its services and not your application. List only the controls you have checked in your own product, such as multi-factor authentication, encryption, tenant isolation and backups.</p></div><div class="card"><h2>2. Fix Your Public Security Signals First (Headers + /.well-known/security.txt)</h2><p style="margin:0;color:#cbd5e1">Some buyers scan your public website as part of their review. Check HSTS, CSP, X-Frame-Options and /.well-known/security.txt before you reply. Test a CSP carefully, because a strict policy can break your own pages.</p></div><div class="card"><h2>3. Ship a Clean /trust Page &amp; Pre-Filled SIG/CAIQ Bank Upfront</h2><p style="margin:0;color:#cbd5e1">Send your trust page, sub-processor list and incident response commitments early. The reviewer can then find basic answers without waiting for you.</p></div>
+    <h2>Frequently Asked Questions</h2>
+    <div class="card"><h3 style="margin:0 0 8px;color:#fff;font-size:16px">Can a startup win enterprise deals without a SOC 2 Type II report?</h3><p style="margin:0;color:#cbd5e1">Sometimes. It depends on the buyer and the data involved. Some will review your answers, policies and SOC 2 plan instead, and others require a report. Ask early whether it is a firm requirement.</p></div><div class="card"><h3 style="margin:0 0 8px;color:#fff;font-size:16px">What is /.well-known/security.txt (RFC 9116)?</h3><p style="margin:0;color:#cbd5e1">It is a standard plain-text file hosted on your domain telling security researchers and enterprise procurement teams how to report vulnerabilities responsibly.</p></div>
+    <div class="card">
+      <h2 style="margin-top:0">Answering a questionnaire now?</h2>
+      <p style="margin:0 0 16px;color:#cbd5e1">The Security Questionnaire Kit is an Excel answer bank with 60 common questions. Each has wording for controls that are in place, in progress or not yet started. It also includes 6 policy templates. From $39 on Gumroad.</p>
+      <a class="btn" href="https://darpanmurly.gumroad.com/l/security-questionnaire-kit">See the Security Questionnaire Kit</a>
+      <p style="margin:16px 0 0;color:#cbd5e1">Want to try it first? <a style="color:#fbbf24" href="https://darpanmurly.gumroad.com/l/security-questionnaire-starter">Get the free 10-question workbook</a>.</p>
+    </div>
+    <h2>More guides</h2>
+    <ul><li><a style="color:#fbbf24" href="../saas-http-security-headers-security-txt-checklist/">SaaS HTTP Security Headers &amp; RFC 9116 security.txt Checklist (2026)</a></li><li><a style="color:#fbbf24" href="../security-questionnaire-answer-examples/">Security Questionnaire Answer Examples: Yes, In Progress and Not Yet</a></li><li><a style="color:#fbbf24" href="../no-penetration-test-report-security-questionnaire/">No Penetration Test Report? How to Answer the Security Questionnaire</a></li><li><a style="color:#fbbf24" href="../business-continuity-plan-security-questionnaire-answer/">Do You Have a Business Continuity Plan? Example Answers for Small SaaS</a></li></ul>
+    <div class="cta">
+      <h2 style="margin:0 0 8px;color:#fff">Check your own website and draft your answers</h2>
+      <p style="margin:0 0 16px;color:#fef3c7">Live HTTP security headers + security.txt scanner, free 10-question SIG/CAIQ autofiller, and $49 flat 5-Asset Enterprise Trust Pack.</p>
+      <a class="btn" style="background:#0f172a" href="https://trustready.onrender.com/?utm_source=seo_guide">Launch Free TrustReady Grader →</a>
+    </div>
+  </div>
+</body>
+</html>
